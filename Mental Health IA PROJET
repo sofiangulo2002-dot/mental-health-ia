@@ -1,0 +1,33 @@
+🧠 Mental Health in Tech - AI Project
+
+##  Objective
+This project uses artificial intelligence (Logistic Regression) to predict whether a person working in the tech industry has received mental health treatment based on demographic and work-related variables.
+
+##  Dataset Description
+The dataset comes from Kaggle: *Mental Health in Tech Survey*.  
+It includes information from employees in the technology industry about their attitudes towards mental health, family history, work environment, and access to treatment.
+
+## Main Variables
+- **Age:** Participant's age  
+- **Gender:** Gender identity  
+- **Country:** Country of residence  
+- **Family_history:** Family history of mental illness  
+- **Treatment:** Whether the person has received mental health treatment (target variable)
+
+## ⚙️ Model Used
+- **Model:** Logistic Regression  
+- **Accuracy:** 0.69  
+The model helps estimate the probability that an individual has received mental health treatment, based on the selected features.
+
+##  Results
+- The model achieved an accuracy of **69%**.  
+- The analysis shows that demographic and workplace factors influence treatment seeking.
+
+##  Video Pitch
+
+
+##  Tools Used
+- Google Colab  
+- Scikit-learn  
+- Seaborn / Matplotlib  
+- GitHub
